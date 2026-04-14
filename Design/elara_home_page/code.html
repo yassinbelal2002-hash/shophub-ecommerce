@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ELARA | Aesthetic Medicine Clinic</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#d2e5f8",
+                        "inverse-surface": "#213241",
+                        "on-surface-variant": "#3f484c",
+                        "primary-fixed": "#b9eaff",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#cadcef",
+                        "surface-container-high": "#d8eafe",
+                        "on-error": "#ffffff",
+                        "background": "#f7f9ff",
+                        "secondary": "#276581",
+                        "on-primary-fixed": "#001f29",
+                        "primary-container": "#367d95",
+                        "surface-variant": "#d2e5f8",
+                        "on-secondary-fixed": "#001e2c",
+                        "surface-bright": "#f7f9ff",
+                        "primary": "#12647b",
+                        "outline": "#70787d",
+                        "on-secondary-container": "#24627e",
+                        "on-primary-container": "#fafdff",
+                        "on-primary-fixed-variant": "#004d61",
+                        "on-error-container": "#93000a",
+                        "surface": "#f7f9ff",
+                        "on-tertiary-container": "#fffbff",
+                        "outline-variant": "#bfc8cd",
+                        "inverse-on-surface": "#e7f2ff",
+                        "primary-fixed-dim": "#8cd0eb",
+                        "tertiary-container": "#8c6c6f",
+                        "surface-container": "#e2efff",
+                        "surface-tint": "#17667e",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#5b4042",
+                        "secondary-fixed-dim": "#95ceef",
+                        "surface-container-low": "#ecf4ff",
+                        "on-tertiary-fixed": "#2b1518",
+                        "on-secondary-fixed-variant": "#004c68",
+                        "secondary-fixed": "#c3e8ff",
+                        "secondary-container": "#a3dcfd",
+                        "tertiary-fixed-dim": "#e3bdc0",
+                        "on-background": "#0b1d2b",
+                        "tertiary-fixed": "#ffd9dc",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#8cd0eb",
+                        "tertiary": "#725457",
+                        "on-surface": "#0b1d2b",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .tonal-layering { background-color: #f7f9ff; }
+        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-sm dark:shadow-none border-none">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-extrabold tracking-tighter text-slate-900 dark:text-slate-50 font-['Space_Grotesk']">ELARA</div>
+<!-- Desktop Navigation -->
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-slate-600 dark:text-slate-400 hover:text-teal-600 transition-colors font-['Space_Grotesk'] font-bold tracking-tight" href="#">Treatments</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-teal-600 transition-colors font-['Space_Grotesk'] font-bold tracking-tight" href="#">Doctors</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-teal-600 transition-colors font-['Space_Grotesk'] font-bold tracking-tight" href="#">Results</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-teal-600 transition-colors font-['Space_Grotesk'] font-bold tracking-tight" href="#">About</a>
+</div>
+<button class="bg-primary text-white px-5 py-2.5 rounded-sm font-['Space_Grotesk'] font-bold tracking-tight text-sm scale-95 active:scale-90 transition-transform hover:opacity-80">
+                BOOK CONSULTATION
+            </button>
+</div>
+</nav>
+<main>
+<!-- Section 1: Hero -->
+<section class="relative min-h-screen flex items-center pt-20 bg-[#F5F7F8] overflow-hidden">
+<div class="absolute inset-0 z-0 opacity-10 pointer-events-none">
+<div class="absolute top-20 right-[-10%] w-[600px] h-[600px] rounded-full border-[1px] border-primary"></div>
+<div class="absolute bottom-10 left-[-5%] w-[400px] h-[400px] rounded-full border-[1px] border-secondary"></div>
+</div>
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center relative z-10">
+<div class="md:col-span-8 lg:col-span-7">
+<span class="inline-block font-label font-semibold text-xs tracking-[0.2em] text-primary mb-6 uppercase">NEW CAIRO · AESTHETIC MEDICINE</span>
+<h1 class="font-headline font-extrabold text-5xl md:text-7xl lg:text-8xl leading-none tracking-tighter text-on-background mb-8">
+                        PRECISION AESTHETICS. <br/>REAL RESULTS.
+                    </h1>
+<p class="font-body text-lg md:text-xl text-on-surface-variant max-w-xl leading-relaxed mb-10">
+                        Elara is a premium aesthetic medicine clinic in New Cairo. We specialize in evidence-based treatments tailored to your unique clinical profile.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-4 rounded-sm font-label font-bold text-sm tracking-wider shadow-md hover:-translate-y-0.5 transition-all">
+                            BOOK A CONSULTATION
+                        </button>
+<button class="border border-outline-variant/40 text-primary px-8 py-4 rounded-sm font-label font-bold text-sm tracking-wider hover:bg-surface-container-low transition-all">
+                            OUR TREATMENTS
+                        </button>
+</div>
+</div>
+</div>
+<!-- Trust Strip -->
+<div class="absolute bottom-0 w-full bg-white/50 backdrop-blur-md border-t border-outline-variant/10 py-6">
+<div class="max-w-7xl mx-auto px-6 flex flex-wrap justify-between items-center gap-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">verified</span>
+<span class="font-label font-bold text-[10px] tracking-[0.15em] text-on-surface-variant">BOARD CERTIFIED</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">verified_user</span>
+<span class="font-label font-bold text-[10px] tracking-[0.15em] text-on-surface-variant">FDA APPROVED TREATMENTS</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">groups</span>
+<span class="font-label font-bold text-[10px] tracking-[0.15em] text-on-surface-variant">500+ PATIENTS TREATED</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Stats Strip -->
+<section class="bg-[#EEF2F5] py-20">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12">
+<div class="border-l-4 border-primary pl-6">
+<div class="font-headline font-extrabold text-4xl text-on-background mb-1">500+</div>
+<div class="font-label text-xs tracking-wider text-outline uppercase">Patients Treated</div>
+</div>
+<div class="border-l-4 border-primary pl-6">
+<div class="font-headline font-extrabold text-4xl text-on-background mb-1">8</div>
+<div class="font-label text-xs tracking-wider text-outline uppercase">Specialist Doctors</div>
+</div>
+<div class="border-l-4 border-primary pl-6">
+<div class="font-headline font-extrabold text-4xl text-on-background mb-1">12</div>
+<div class="font-label text-xs tracking-wider text-outline uppercase">Treatment Protocols</div>
+</div>
+<div class="border-l-4 border-primary pl-6">
+<div class="font-headline font-extrabold text-4xl text-on-background mb-1">98%</div>
+<div class="font-label text-xs tracking-wider text-outline uppercase">Patient Satisfaction</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Treatments Preview -->
+<section class="py-32 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-20">
+<span class="font-label font-semibold text-xs tracking-[0.2em] text-primary mb-4 uppercase block">WHAT WE DO</span>
+<h2 class="font-headline font-extrabold text-4xl md:text-5xl text-on-background tracking-tighter">TREATMENTS BUILT ON EVIDENCE.</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Treatment Card 1 -->
+<div class="bg-white border-t-[3px] border-secondary p-10 flex flex-col items-start hover:shadow-xl transition-shadow group">
+<div class="w-12 h-12 bg-surface-container-low flex items-center justify-center rounded-sm mb-8 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">face</span>
+</div>
+<h3 class="font-headline font-bold text-xl text-on-background mb-4">Precision Fillers</h3>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed mb-8">
+                            Advanced anatomical mapping to restore volume and structure with natural-looking facial harmony and medical safety.
+                        </p>
+<a class="mt-auto font-label font-bold text-xs tracking-widest text-primary flex items-center gap-2" href="#">
+                            EXPLORE CLINICAL DATA <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Treatment Card 2 -->
+<div class="bg-white border-t-[3px] border-secondary p-10 flex flex-col items-start hover:shadow-xl transition-shadow group">
+<div class="w-12 h-12 bg-surface-container-low flex items-center justify-center rounded-sm mb-8 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">flare</span>
+</div>
+<h3 class="font-headline font-bold text-xl text-on-background mb-4">Laser Resurfacing</h3>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed mb-8">
+                            Fractionated laser protocols designed to target pigmentation and texture issues at the cellular level with minimal downtime.
+                        </p>
+<a class="mt-auto font-label font-bold text-xs tracking-widest text-primary flex items-center gap-2" href="#">
+                            EXPLORE CLINICAL DATA <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Treatment Card 3 -->
+<div class="bg-white border-t-[3px] border-secondary p-10 flex flex-col items-start hover:shadow-xl transition-shadow group">
+<div class="w-12 h-12 bg-surface-container-low flex items-center justify-center rounded-sm mb-8 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">biotech</span>
+</div>
+<h3 class="font-headline font-bold text-xl text-on-background mb-4">Regenerative PRP</h3>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed mb-8">
+                            Utilizing high-concentration Platelet-Rich Plasma to stimulate natural collagen production and hair follicles.
+                        </p>
+<a class="mt-auto font-label font-bold text-xs tracking-widest text-primary flex items-center gap-2" href="#">
+                            EXPLORE CLINICAL DATA <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Doctors Preview -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-20 text-center">
+<span class="font-label font-semibold text-xs tracking-[0.2em] text-primary mb-4 uppercase block">THE TEAM</span>
+<h2 class="font-headline font-extrabold text-4xl md:text-5xl text-on-background tracking-tighter">YOUR TREATMENT. YOUR DOCTOR. YOUR OUTCOME.</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-12">
+<!-- Dr. 1 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-48 h-48 rounded-full border-4 border-white shadow-lg overflow-hidden mb-8 bg-gradient-to-tr from-slate-200 to-slate-100 flex items-center justify-center relative">
+<span class="material-symbols-outlined text-6xl text-slate-400">person</span>
+<div class="absolute bottom-0 bg-primary text-white px-3 py-1 text-[10px] font-label font-bold tracking-widest rounded-full">12 YRS EXP</div>
+</div>
+<h3 class="font-headline font-bold text-2xl text-on-background mb-1">Dr. Layla Mostafa</h3>
+<p class="font-label text-xs tracking-wider text-outline mb-6">FACIAL RECONSTRUCTION SPECIALIST</p>
+</div>
+<!-- Dr. 2 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-48 h-48 rounded-full border-4 border-white shadow-lg overflow-hidden mb-8 bg-gradient-to-tr from-slate-200 to-slate-100 flex items-center justify-center relative">
+<span class="material-symbols-outlined text-6xl text-slate-400">person</span>
+<div class="absolute bottom-0 bg-primary text-white px-3 py-1 text-[10px] font-label font-bold tracking-widest rounded-full">15 YRS EXP</div>
+</div>
+<h3 class="font-headline font-bold text-2xl text-on-background mb-1">Dr. Omar Khalil</h3>
+<p class="font-label text-xs tracking-wider text-outline mb-6">DERMATOLOGICAL LASER EXPERT</p>
+</div>
+<!-- Dr. 3 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-48 h-48 rounded-full border-4 border-white shadow-lg overflow-hidden mb-8 bg-gradient-to-tr from-slate-200 to-slate-100 flex items-center justify-center relative">
+<span class="material-symbols-outlined text-6xl text-slate-400">person</span>
+<div class="absolute bottom-0 bg-primary text-white px-3 py-1 text-[10px] font-label font-bold tracking-widest rounded-full">10 YRS EXP</div>
+</div>
+<h3 class="font-headline font-bold text-2xl text-on-background mb-1">Dr. Sara El-Din</h3>
+<p class="font-label text-xs tracking-wider text-outline mb-6">AESTHETIC MEDICINE DIRECTOR</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: How It Works -->
+<section class="py-32 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-24">
+<h2 class="font-headline font-extrabold text-4xl md:text-6xl text-on-background tracking-tighter uppercase">FOUR STEPS. ZERO GUESSWORK.</h2>
+</div>
+<div class="relative grid md:grid-cols-4 gap-8">
+<!-- Progress Line (Hidden on Mobile) -->
+<div class="hidden md:block absolute top-12 left-0 w-full h-[1px] bg-outline-variant/30 z-0"></div>
+<!-- Step 1 -->
+<div class="relative z-10 flex flex-col items-center md:items-start">
+<div class="w-24 h-24 bg-white border border-outline-variant/20 flex items-center justify-center rounded-sm mb-8">
+<span class="font-headline font-extrabold text-4xl text-primary/20">01</span>
+</div>
+<h4 class="font-headline font-bold text-lg text-on-background mb-4">Consult</h4>
+<p class="font-body text-sm text-on-surface-variant text-center md:text-left">In-depth digital mapping of your facial structure and skin health.</p>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 flex flex-col items-center md:items-start">
+<div class="w-24 h-24 bg-white border border-outline-variant/20 flex items-center justify-center rounded-sm mb-8">
+<span class="font-headline font-extrabold text-4xl text-primary/20">02</span>
+</div>
+<h4 class="font-headline font-bold text-lg text-on-background mb-4">Plan</h4>
+<p class="font-body text-sm text-on-surface-variant text-center md:text-left">Custom clinical protocol tailored to your desired longevity and results.</p>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 flex flex-col items-center md:items-start">
+<div class="w-24 h-24 bg-white border border-outline-variant/20 flex items-center justify-center rounded-sm mb-8">
+<span class="font-headline font-extrabold text-4xl text-primary/20">03</span>
+</div>
+<h4 class="font-headline font-bold text-lg text-on-background mb-4">Treat</h4>
+<p class="font-body text-sm text-on-surface-variant text-center md:text-left">Surgically precise application using the latest FDA-cleared technologies.</p>
+</div>
+<!-- Step 4 -->
+<div class="relative z-10 flex flex-col items-center md:items-start">
+<div class="w-24 h-24 bg-white border border-outline-variant/20 flex items-center justify-center rounded-sm mb-8">
+<span class="font-headline font-extrabold text-4xl text-primary/20">04</span>
+</div>
+<h4 class="font-headline font-bold text-lg text-on-background mb-4">Follow Up</h4>
+<p class="font-body text-sm text-on-surface-variant text-center md:text-left">Dedicated post-treatment monitoring to ensure optimal healing and results.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 6: Testimonials -->
+<section class="py-32 bg-[#F5F7F8]">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-white p-10 border-t-[3px] border-primary">
+<div class="flex text-primary mb-6">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="font-body italic text-on-background mb-8 leading-relaxed">
+                            "The clinical precision at Elara is unmatched. Dr. Layla took the time to explain the science behind my fillers. The results are subtle and sophisticated."
+                        </p>
+<div class="font-label font-bold text-[10px] tracking-widest text-outline uppercase">M. ABDULLAH · PATIENT</div>
+</div>
+<div class="bg-white p-10 border-t-[3px] border-primary">
+<div class="flex text-primary mb-6">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="font-body italic text-on-background mb-8 leading-relaxed">
+                            "Clean, professional, and evidence-based. I've never felt more comfortable in a clinic. My laser treatment has completely cleared my sun damage."
+                        </p>
+<div class="font-label font-bold text-[10px] tracking-widest text-outline uppercase">S. KHALIL · PATIENT</div>
+</div>
+<div class="bg-white p-10 border-t-[3px] border-primary">
+<div class="flex text-primary mb-6">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="font-body italic text-on-background mb-8 leading-relaxed">
+                            "The follow-up care is what sets them apart. They are truly invested in your long-term aesthetic health, not just the one-time procedure."
+                        </p>
+<div class="font-label font-bold text-[10px] tracking-widest text-outline uppercase">J. FARAH · PATIENT</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 7: Booking CTA -->
+<section class="py-32 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid md:grid-cols-2 gap-20 items-center">
+<div>
+<h2 class="font-headline font-extrabold text-5xl text-on-background leading-none tracking-tighter mb-8">BOOK YOUR CONSULTATION.</h2>
+<p class="font-body text-lg text-on-surface-variant mb-10 leading-relaxed">
+                            Start your journey with a comprehensive clinical assessment. Our specialists are ready to design your bespoke aesthetic roadmap.
+                        </p>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-surface-container-low flex items-center justify-center rounded-sm text-primary">
+<span class="material-symbols-outlined">call</span>
+</div>
+<span class="font-label font-bold text-sm tracking-wide">+20 02 123 4567</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-surface-container-low flex items-center justify-center rounded-sm text-primary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<span class="font-label font-bold text-sm tracking-wide">Street 90, New Cairo, Egypt</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-10 rounded-sm">
+<form class="space-y-6">
+<div>
+<label class="font-label font-bold text-[10px] tracking-[0.15em] text-outline mb-2 block uppercase">Full Name</label>
+<input class="w-full bg-white border-0 border-b border-outline-variant/30 py-3 focus:ring-0 focus:border-primary transition-colors font-body text-sm" placeholder="Your clinical name" type="text"/>
+</div>
+<div>
+<label class="font-label font-bold text-[10px] tracking-[0.15em] text-outline mb-2 block uppercase">Medical Interest</label>
+<select class="w-full bg-white border-0 border-b border-outline-variant/30 py-3 focus:ring-0 focus:border-primary transition-colors font-body text-sm appearance-none">
+<option>Injectables &amp; Fillers</option>
+<option>Laser Treatments</option>
+<option>Regenerative Medicine</option>
+<option>Skin Revitalization</option>
+</select>
+</div>
+<div>
+<label class="font-label font-bold text-[10px] tracking-[0.15em] text-outline mb-2 block uppercase">Preferred Date</label>
+<input class="w-full bg-white border-0 border-b border-outline-variant/30 py-3 focus:ring-0 focus:border-primary transition-colors font-body text-sm" type="date"/>
+</div>
+<button class="w-full bg-primary text-white py-5 rounded-sm font-label font-bold tracking-[0.15em] text-xs hover:opacity-90 transition-opacity" type="submit">
+                                REQUEST CONSULTATION
+                            </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full py-12 px-6 border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+<div class="max-w-sm">
+<div class="text-lg font-black tracking-widest uppercase text-slate-900 dark:text-slate-50 font-headline mb-6">ELARA</div>
+<p class="font-['Inter'] text-sm leading-relaxed tracking-wide text-slate-500 dark:text-slate-400 mb-6">
+                    A destination for architectural beauty and clinical precision. Dedicated to providing the highest standard of aesthetic medical care.
+                </p>
+<p class="font-['Inter'] text-sm leading-relaxed tracking-wide text-slate-500 dark:text-slate-400">
+                    © 2024 ELARA CLINIC. New Cairo, Egypt. info@elaraclinic.com
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-16">
+<div>
+<h5 class="font-label font-bold text-[10px] tracking-widest text-on-background mb-6 uppercase">Navigation</h5>
+<ul class="space-y-4">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-teal-600 transition-colors text-sm font-['Inter']" href="#">Instagram</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-teal-600 transition-colors text-sm font-['Inter']" href="#">LinkedIn</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label font-bold text-[10px] tracking-widest text-on-background mb-6 uppercase">Legal</h5>
+<ul class="space-y-4">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-teal-600 transition-colors text-sm font-['Inter']" href="#">Privacy Policy</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-teal-600 transition-colors text-sm font-['Inter']" href="#">Terms</a></li>
+</ul>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ELARA | Treatments Built on Evidence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#d2e5f8",
+                    "inverse-surface": "#213241",
+                    "on-surface-variant": "#3f484c",
+                    "primary-fixed": "#b9eaff",
+                    "on-tertiary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#cadcef",
+                    "surface-container-high": "#d8eafe",
+                    "on-error": "#ffffff",
+                    "background": "#f7f9ff",
+                    "secondary": "#276581",
+                    "on-primary-fixed": "#001f29",
+                    "primary-container": "#367d95",
+                    "surface-variant": "#d2e5f8",
+                    "on-secondary-fixed": "#001e2c",
+                    "surface-bright": "#f7f9ff",
+                    "primary": "#12647b",
+                    "outline": "#70787d",
+                    "on-secondary-container": "#24627e",
+                    "on-primary-container": "#fafdff",
+                    "on-primary-fixed-variant": "#004d61",
+                    "on-error-container": "#93000a",
+                    "surface": "#f7f9ff",
+                    "on-tertiary-container": "#fffbff",
+                    "outline-variant": "#bfc8cd",
+                    "inverse-on-surface": "#e7f2ff",
+                    "primary-fixed-dim": "#8cd0eb",
+                    "tertiary-container": "#8c6c6f",
+                    "surface-container": "#e2efff",
+                    "surface-tint": "#17667e",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#5b4042",
+                    "secondary-fixed-dim": "#95ceef",
+                    "surface-container-low": "#ecf4ff",
+                    "on-tertiary-fixed": "#2b1518",
+                    "on-secondary-fixed-variant": "#004c68",
+                    "secondary-fixed": "#c3e8ff",
+                    "secondary-container": "#a3dcfd",
+                    "tertiary-fixed-dim": "#e3bdc0",
+                    "on-background": "#0b1d2b",
+                    "tertiary-fixed": "#ffd9dc",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#8cd0eb",
+                    "tertiary": "#725457",
+                    "on-surface": "#0b1d2b",
+                    "on-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-layering { background-color: #ecf4ff; }
+        .glass-nav { background-color: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-extrabold tracking-tighter text-slate-900 dark:text-slate-50 font-['Space_Grotesk']">
+                ELARA
+            </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-['Space_Grotesk'] font-bold tracking-tight text-teal-700 dark:text-teal-300 border-b-2 border-teal-600 pb-1" href="#">Treatments</a>
+<a class="font-['Space_Grotesk'] font-bold tracking-tight text-slate-600 dark:text-slate-400 hover:text-teal-600 transition-colors" href="#">Doctors</a>
+<a class="font-['Space_Grotesk'] font-bold tracking-tight text-slate-600 dark:text-slate-400 hover:text-teal-600 transition-colors" href="#">Results</a>
+<a class="font-['Space_Grotesk'] font-bold tracking-tight text-slate-600 dark:text-slate-400 hover:text-teal-600 transition-colors" href="#">About</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 text-xs font-bold tracking-widest hover:opacity-80 transition-all duration-300 scale-95 active:scale-90 rounded-sm">
+                BOOK CONSULTATION
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-6 max-w-7xl mx-auto">
+<!-- Header Section -->
+<header class="mb-24 max-w-4xl">
+<div class="inline-block bg-surface-container-high px-3 py-1 mb-6">
+<span class="text-[10px] font-label font-semibold uppercase tracking-[0.2em] text-primary">Clinical Editorial / 2024</span>
+</div>
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold tracking-tighter leading-[0.9] text-on-background uppercase mb-8">
+                TREATMENTS BUILT ON EVIDENCE. <span class="text-primary/40">CLINICAL RIGOR IN EVERY PROCEDURE.</span>
+</h1>
+<div class="flex flex-col md:flex-row gap-12 items-start mt-12">
+<p class="text-lg leading-relaxed text-on-surface-variant max-w-lg">
+                    We redefine aesthetic medicine through the lens of surgical precision and evidence-based protocols. No trends. Only measurable clinical outcomes.
+                </p>
+<div class="flex gap-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="verified_user">verified_user</span>
+<div>
+<p class="text-[10px] font-label font-bold tracking-widest uppercase text-on-background">FDA APPROVED</p>
+<p class="text-[10px] text-on-surface-variant">GOLD STANDARD DEVICES</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="clinical_notes">clinical_notes</span>
+<div>
+<p class="text-[10px] font-label font-bold tracking-widest uppercase text-on-background">PEER REVIEWED</p>
+<p class="text-[10px] text-on-surface-variant">EVIDENCE-BASED CARE</p>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Treatments Grid -->
+<div class="space-y-32">
+<!-- Section: FACIAL AESTHETICS -->
+<section>
+<div class="flex items-baseline gap-4 mb-12">
+<h2 class="text-xs font-label font-bold tracking-[0.3em] uppercase text-tertiary">FACIAL AESTHETICS</h2>
+<div class="h-px flex-grow bg-outline-variant/20"></div>
+</div>
+<div class="grid md:grid-cols-2 gap-12">
+<!-- Card 01 -->
+<div class="group bg-surface-container-lowest border-t-[3px] border-secondary p-10 flex flex-col justify-between min-h-[320px] shadow-[0_8px_40px_rgba(11,29,43,0.06)] transition-transform hover:-translate-y-2">
+<div>
+<span class="text-4xl font-headline font-light text-primary/20 mb-6 block">01</span>
+<h3 class="text-2xl font-headline font-bold tracking-tight mb-4 text-on-background">Facial Contouring</h3>
+<p class="text-on-surface-variant leading-relaxed max-w-xs">
+                                Precision filler placement guided by facial geometry. Restoring architectural volume with medical-grade injectables.
+                            </p>
+</div>
+<div class="mt-8 flex justify-between items-center">
+<span class="text-[10px] font-label font-bold tracking-widest text-primary">ANATOMICAL PRECISION</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Card 04 -->
+<div class="group bg-surface-container-lowest border-t-[3px] border-secondary p-10 flex flex-col justify-between min-h-[320px] shadow-[0_8px_40px_rgba(11,29,43,0.06)] transition-transform hover:-translate-y-2">
+<div>
+<span class="text-4xl font-headline font-light text-primary/20 mb-6 block">04</span>
+<h3 class="text-2xl font-headline font-bold tracking-tight mb-4 text-on-background">Lip Enhancement</h3>
+<p class="text-on-surface-variant leading-relaxed max-w-xs">
+                                Natural definition. Calibrated, never overdone. Focus on vermillion border integrity and aesthetic ratio.
+                            </p>
+</div>
+<div class="mt-8 flex justify-between items-center">
+<span class="text-[10px] font-label font-bold tracking-widest text-primary">CALIBRATED RESULTS</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: SKIN HEALTH -->
+<section>
+<div class="flex items-baseline gap-4 mb-12">
+<h2 class="text-xs font-label font-bold tracking-[0.3em] uppercase text-tertiary">SKIN HEALTH</h2>
+<div class="h-px flex-grow bg-outline-variant/20"></div>
+</div>
+<div class="grid md:grid-cols-2 gap-12">
+<!-- Card 02 -->
+<div class="group bg-surface-container-lowest border-t-[3px] border-secondary p-10 flex flex-col justify-between min-h-[320px] shadow-[0_8px_40px_rgba(11,29,43,0.06)] transition-transform hover:-translate-y-2">
+<div>
+<span class="text-4xl font-headline font-light text-primary/20 mb-6 block">02</span>
+<h3 class="text-2xl font-headline font-bold tracking-tight mb-4 text-on-background">Skin Resurfacing</h3>
+<p class="text-on-surface-variant leading-relaxed max-w-xs">
+                                Medical-grade laser protocols for texture and tone. Utilizing fractional CO2 and Erbium:YAG technology.
+                            </p>
+</div>
+<div class="mt-8 flex justify-between items-center">
+<span class="text-[10px] font-label font-bold tracking-widest text-primary">PHOTOMEDICINE</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Card 05 -->
+<div class="group bg-surface-container-lowest border-t-[3px] border-secondary p-10 flex flex-col justify-between min-h-[320px] shadow-[0_8px_40px_rgba(11,29,43,0.06)] transition-transform hover:-translate-y-2">
+<div>
+<span class="text-4xl font-headline font-light text-primary/20 mb-6 block">05</span>
+<h3 class="text-2xl font-headline font-bold tracking-tight mb-4 text-on-background">Acne Management</h3>
+<p class="text-on-surface-variant leading-relaxed max-w-xs">
+                                Clinical-grade treatments for active and post-acne. Personalized protocols combining topicals and light therapy.
+                            </p>
+</div>
+<div class="mt-8 flex justify-between items-center">
+<span class="text-[10px] font-label font-bold tracking-widest text-primary">DERMATOLOGICAL RIGOR</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: BODY & ANTI-AGEING -->
+<section>
+<div class="flex items-baseline gap-4 mb-12">
+<h2 class="text-xs font-label font-bold tracking-[0.3em] uppercase text-tertiary">BODY &amp; ANTI-AGEING</h2>
+<div class="h-px flex-grow bg-outline-variant/20"></div>
+</div>
+<div class="grid md:grid-cols-2 gap-12">
+<!-- Card 03 -->
+<div class="group bg-surface-container-lowest border-t-[3px] border-secondary p-10 flex flex-col justify-between min-h-[320px] shadow-[0_8px_40px_rgba(11,29,43,0.06)] transition-transform hover:-translate-y-2">
+<div>
+<span class="text-4xl font-headline font-light text-primary/20 mb-6 block">03</span>
+<h3 class="text-2xl font-headline font-bold tracking-tight mb-4 text-on-background">Anti-Ageing Protocols</h3>
+<p class="text-on-surface-variant leading-relaxed max-w-xs">
+                                Evidence-based. No trends. No shortcuts. Cellular regeneration strategies focused on long-term dermal health.
+                            </p>
+</div>
+<div class="mt-8 flex justify-between items-center">
+<span class="text-[10px] font-label font-bold tracking-widest text-primary">LONGEVITY SCIENCE</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Card 06 -->
+<div class="group bg-surface-container-lowest border-t-[3px] border-secondary p-10 flex flex-col justify-between min-h-[320px] shadow-[0_8px_40px_rgba(11,29,43,0.06)] transition-transform hover:-translate-y-2">
+<div>
+<span class="text-4xl font-headline font-light text-primary/20 mb-6 block">06</span>
+<h3 class="text-2xl font-headline font-bold tracking-tight mb-4 text-on-background">Body Contouring</h3>
+<p class="text-on-surface-variant leading-relaxed max-w-xs">
+                                Non-surgical fat reduction with measurable outcomes. Targeted adipolysis utilizing ultrasound and radiofrequency.
+                            </p>
+</div>
+<div class="mt-8 flex justify-between items-center">
+<span class="text-[10px] font-label font-bold tracking-widest text-primary">SCULPTURAL PRECISION</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Trust Signal Bar -->
+<section class="mt-32 p-12 tonal-layering flex flex-wrap justify-between items-center gap-8">
+<div class="max-w-sm">
+<h4 class="text-xs font-label font-bold tracking-[0.2em] text-primary mb-2">CLINICAL ASSURANCE</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">All procedures at ELARA are administered by board-certified practitioners using industry-leading medical technologies.</p>
+</div>
+<div class="flex gap-12">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-secondary mb-2" data-icon="biotech">biotech</span>
+<span class="text-[10px] font-label font-bold tracking-widest">ADVANCED LABS</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-secondary mb-2" data-icon="health_and_safety">health_and_safety</span>
+<span class="text-[10px] font-label font-bold tracking-widest">ISO CERTIFIED</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-secondary mb-2" data-icon="science">science</span>
+<span class="text-[10px] font-label font-bold tracking-widest">DATA-DRIVEN</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-6 flex flex-col md:flex-row justify-between items-start max-w-7xl mx-auto border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950">
+<div class="mb-8 md:mb-0">
+<div class="text-lg font-black tracking-widest uppercase text-slate-900 dark:text-slate-50 mb-4">ELARA</div>
+<p class="font-['Inter'] text-sm leading-relaxed tracking-wide text-slate-500 dark:text-slate-400 max-w-sm">
+                © 2024 ELARA CLINIC. New Cairo, Egypt. info@elaraclinic.com
+            </p>
+</div>
+<div class="flex flex-wrap gap-8">
+<a class="font-['Inter'] text-sm leading-relaxed tracking-wide text-slate-500 dark:text-slate-400 hover:text-teal-600 transition-colors" href="#">Instagram</a>
+<a class="font-['Inter'] text-sm leading-relaxed tracking-wide text-slate-500 dark:text-slate-400 hover:text-teal-600 transition-colors" href="#">LinkedIn</a>
+<a class="font-['Inter'] text-sm leading-relaxed tracking-wide text-slate-500 dark:text-slate-400 hover:text-teal-600 transition-colors" href="#">Privacy Policy</a>
+<a class="font-['Inter'] text-sm leading-relaxed tracking-wide text-slate-500 dark:text-slate-400 hover:text-teal-600 transition-colors" href="#">Terms</a>
+</div>
+</footer>
+</body></html>
